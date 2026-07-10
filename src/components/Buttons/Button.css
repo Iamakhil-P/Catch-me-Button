@@ -1,0 +1,13 @@
+ button{
+    background-color: #099be4;
+    color: black;
+    height: 30px;
+    width: 90px;
+    position: absolute;
+     
+    right:0px;
+    
+    border: 1px solid rgb(10, 249, 249);
+    border-radius: 7px;
+    
+ }
